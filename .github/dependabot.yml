@@ -1,0 +1,9 @@
+version: 2
+updates:
+  # Supply chain: the PowerShell script has no package dependencies,
+  # so only the GitHub Actions workflow is tracked. Dependabot opens
+  # PRs for updates; the tests workflow verifies them.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

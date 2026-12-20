@@ -6,7 +6,7 @@ on:
     paths: ["SystemDiskCleaner.ps1", "tests/**", ".github/workflows/tests.yml"]
   pull_request:
     branches: [main]
-    paths: ["SystemDiskCleaner.ps1", "tests/**"]
+    paths: ["SystemDiskCleaner.ps1", "tests/**", ".github/workflows/tests.yml"]
   workflow_dispatch:
 
 permissions:

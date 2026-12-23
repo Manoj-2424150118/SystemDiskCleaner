@@ -10,7 +10,7 @@ $failed = $false
 $scriptDir = Split-Path -Parent $PSScriptRoot
 $cleanerScript = Join-Path $scriptDir "SystemDiskCleaner.ps1"
 if (-not (Test-Path $cleanerScript)) {
-    $cleanerScript = "C:\Users\Manoj\.gemini\antigravity\scratch\SystemDiskCleaner\SystemDiskCleaner.ps1"
+    throw "SystemDiskCleaner.ps1 not found next to the tests folder: $cleanerScript"
 }
 
 Write-Host "==========================================================" -ForegroundColor Cyan

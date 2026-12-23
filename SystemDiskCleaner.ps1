@@ -270,7 +270,7 @@ function Remove-ItemCompletely {
         $env:ProgramFiles,
         "${env:ProgramFiles(x86)}",
         "C:\Users",
-        "C:\Users\Manoj\CrossDevice"
+        "$env:USERPROFILE\CrossDevice"
     )
     foreach ($fb in $forbidden) {
         if ($fb) {
